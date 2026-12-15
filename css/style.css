@@ -1,0 +1,199 @@
+/* comp color pallette #040721, #211B04, #242A61, #766836, and #FEFEFF*/
+/* anal color pallette #E0357A, #B8225F, #E04036,  #A936E0, and #E05E36 */
+
+/* BODY: font, text color and 
+page background */
+/* The background property is a shorthand property for:
+background-color |background-image|background-position|background-size
+background-repeat|background-origin|background-clip|background-attachment */
+/* The CSS element selector selects all elements with the specified element name.This selector can be namespaced when using @namespace. */
+body {
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  color: #040721;
+  background-color: #fefeff;
+  margin: 0;
+}
+
+/* HEADER: background color, text colors */
+/* The text-align property specifies the horizontal alignment of text in an element. */
+header {
+  background-color: #040721;
+  color: #fefeff;
+  padding: 15px;
+  text-align: center;
+}
+
+/*===== LOGO: image decoration========== */
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/*========== NAVIGATION: links ===========*/
+/* The CSS descendant combinator (a single space) is used to select elements inside elements. Elements matched by the second selector are selected if they have an ancestor (parent, parent's parent, parent's parent's parent, etc.) element matching the first selec */
+nav a {
+  color: #fefeff;
+  text-decoration: none;
+  margin: 0 10px;
+}
+/* The CSS :hover pseudo-class is used to select elements when you mouse over them. Tip: The :hover pseudo-class can be used on all elements, not only on links. */
+nav a:hover {
+  text-decoration: underline;
+}
+nav a {
+  font-family: "Montserrat", sans-serif;
+  font-size: 18px;
+}
+/* =========== MAIN ================= */
+main {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+}
+h1 {
+  font-family: "Oswald", sans-serif;
+  font-size: 40px;
+  color: #040721;
+}
+h2 {
+  font-family: "Poppins", sans-serif;
+  font-size: 26px;
+  color: #040721;
+}
+/* ============= IMAGES ================== */
+img {
+  max-width: 100%;
+  height: auto;
+  border: 2px solid #040721;
+}
+
+/* =========== FORM INPUT FONTS ====================*/
+/* The CSS selector list combinator (,) is used to select all the matching elements. Separate each element name with a comma. */
+input,
+button {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+}
+
+/* =========FORM: box with a border ===========*/
+/* The border property is a shorthand property for:
+border-width|border-style (required)|border-color */
+form {
+  background-color: #fefeff;
+  border: 2px solid #040721;
+  padding: 20px;
+}
+
+/* ======= LABELS: =========== */
+/* The display property specifies the display behavior (the type of rendering box) of an element.
+/* Displays an element as a block element (like <p>). It starts on a new line, and takes up the whole width */
+label {
+  display: block;
+  margin: 8px 0;
+}
+
+fieldset {
+  margin: 15px 0;
+}
+/* The cursor property specifies the mouse cursor to be displayed when pointing over an element. */
+/* The cursor is a pointer and indicates a link */
+/*================= BUTTONS ===========================*/
+button {
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  background-color: #e0357a;
+  color: #040721;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #b8225f;
+  color: #fefeff;
+}
+/* The CSS #id selector selects the element with the specified id. */
+/* SUMMARY: box that shows the order */
+#summary {
+  background-color: #fefeff;
+  border: 2px solid #e0357a;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+/*================FORM FIELDS:======================= */
+input {
+  background-color: #fefeff;
+  color: #040721;
+  border: 1px solid #040721;
+  padding: 6px;
+}
+
+fieldset {
+  border: 1px solid #040721;
+}
+/* The attribute selector selects HTML elements with a given attribute set.  */
+/* The code says select every attribute element that has a radio or checkbox and do not put a border around it. */
+input[type="radio"],
+input[type="checkbox"] {
+  border: none;
+}
+/* =================== FOOTER ====================== */
+footer {
+  background-color: #040721;
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #fefeff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
+footer p {
+  margin: 6px 0;
+}
+/* The text-decoration property specifies the decoration added to text, and is a shorthand property for:
+text-decoration-line (required)|text-decoration-color|text-decoration-style|text-decoration-thickness */
+footer a {
+  color: #fefeff;
+  text-decoration: none;
+}
+footer a :hover {
+  text-decoration: underline;
+}
+
+/* ================================================================= */
+/* media query */
+/* ================================================================= */
+
+/* tablet */
+@media (min-width: 601px) and (max-width: 1024px) {
+  main {
+    max-width: 90%;
+  }
+  h1 {
+    font-size: 34px;
+  }
+}
+
+/* mobile */
+@media (min-width: 600px) {
+  header {
+    padding: 10px;
+  }
+  nav a {
+    display: block;
+    margin: 8px 0;
+  }
+  h1 {
+    font-size: 30px;
+  }
+  h2 {
+    font-size: 22px;
+  }
+  main {
+    padding: 10px;
+  }
+}
