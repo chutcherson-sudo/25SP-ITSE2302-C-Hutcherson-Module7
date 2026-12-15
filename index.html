@@ -1,0 +1,165 @@
+<!-- always start with index.html =is the main page for my site  -->
+<!-- all html docs start with <!doctype> declaration  -->
+<!doctype html>
+<html lang="en">
+  <!-- html=root of an HTML document -->
+  <!-- lang=language en= english practice adding to all sites-->
+  <head>
+    <!-- charset =character set example numbers and symbols  -->
+    <!--utf need to be coded in lower case utf-8 =encoding  -->
+    <meta charset="utf-8" />
+
+    <meta
+      name="description"
+      content=" The autobiography shared detailed information about the life challenges and adversities of Cassandra Lenell Hutcherson"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- title is not the main page  title is displayed in the top tab -->
+    <title>TrenDTees</title>
+
+    <!-- The <link> tag defines the relationship between the current document and an external resource.The <link> tag is most often used to link to external style sheets or to add a favicon to your website.The <link> element is an empty element, it contains attributes only.
+ -->
+    <!-- The <style> tag is used to define style information (CSS) for a document.
+
+Inside the <style> element you specify how HTML elements should render in a browser.The <style> element must be included inside the <head> section of the document. -->
+
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="javascript/scripts.js" defer></script>
+
+    <!-- google font for menu -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- goole font for h1 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- google font for h2 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- google font for body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <!-- The <body> tag defines the document's body.
+The <body> element contains all the contents of an HTML document, such as headings, paragraphs, images, hyperlinks, tables, lists, etc.Note: There can only be one <body> element in an HTML document. -->
+  <body>
+    <!-- The <header> element represents a container for introductory content or a set of navigational links.A <header> element typically contains:
+one or more heading elements (<h1> - <h6>)
+logo or icon authorship information
+Note: You can have several <header> elements in one HTML document. However, <header> cannot be placed within a <footer>, <address> or another <header> element. -->
+    <header>
+      <img
+        src="images/trendtees_logo.png"
+        width="197"
+        height="192"
+        alt="trendtees logo"
+      />
+      <!-- The <nav> tag defines a set of navigation links.Notice that NOT all links of a document should be inside a <nav> element. The <nav> element is intended only for major blocks of navigation links.Browsers, such as screen readers for disabled users, can use this element to determine whether to omit the initial rendering of this content. -->
+
+      <!-- The <a> tag defines a hyperlink, which is used to link from one page to another. The most important attribute of the <a> element is the href attribute, which indicates the link's destination. By default, links will appear as follows in all browsers: An unvisited link is underlined and blue A visited link is underlined and purple An active link is underlined and red -->
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">Shop</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+      </nav>
+    </header>
+    <!-- The <main> tag specifies the main content of a document.The content inside the <main> element should be unique to the document. It should not contain any content that is repeated across documents such as sidebars, navigation links, copyright information, site logos, and search forms. -->
+    <main>
+      <!-- The <h1> to <h6> tags also supports the Global Attributes in HTML. -->
+      <!-- There can only be one H1 heading per page. -->
+      <h1>Custom Printed T-Shirts</h1>
+      <!-- The <img> tag is used to embed an image in an HTML page.Images are not technically inserted into a web page; images are linked to web pages. The <img> tag creates a holding space for the referenced image.The <img> tag has two required attributes:src - Specifies the path to the imagealt - Specifies an alternate text for the image, if the image for some reason cannot be displayed -->
+      <img
+        src="images/Tshirt_1.png"
+        width="300"
+        height="300"
+        alt="White classic tee and hat with log go here place sign"
+      />
+      <img
+        src="images/tshirt_2.png"
+        width="300"
+        height="300"
+        alt="black classic tee and hat with log go here place sign"
+      />
+      <!-- H2 is the subheading. It's smaller than H1 and the larger the number get, the smaller. The heading  Get. -->
+      <h2>Place your order</h2>
+      <!-- The <form> tag is used to create an HTML form for user input.The <form> element can contain one or more of the following form elements: -->
+      <form id="f">
+        <!-- The <label> tag defines a label for several elements: -->
+        <label>First Name <input type="text" id="first" required /></label>
+        <label>Last Name <input type="text" id="last" required /></label>
+        <label>Email <input type="email" id="email" required /></label>
+        <label
+          >Quantity <input type="number" id="qty" min="1" value="1" required
+        /></label>
+        <label>Needed by <input type="date" id="date" required /></label>
+        <!-- The <fieldset> tag is used to group related elements in a form.The <fieldset> tag draws a box around the related elements.Tip: The <legend> tag is used to define a caption for the <fieldset> element. -->
+        <fieldset>
+          <!-- The <legend> tag defines a caption for the <fieldset> element. -->
+          <legend>Shirt (price per shirt)</legend>
+          <!-- The <input> tag specifies an input field where the user can enter data.The <input> element is the most important form element.The <input> element can be displayed in several ways, depending on the type attribute. -->
+          <label
+            ><input type="radio" name="shirt" value="12" required /> Classic Tee
+            $12</label
+          >
+          <label
+            ><input type="radio" name="shirt" value="18" /> Premium Tee
+            $18</label
+          >
+        </fieldset>
+        <fieldset>
+          <legend>Extras (flat fee)</legend>
+          <label
+            ><input type="checkbox" name="extra" value="45" /> Design Service
+            $45</label
+          >
+          <label
+            ><input type="checkbox" name="extra" value="15" /> Rush Production
+            $15</label
+          >
+          <label
+            ><input type="checkbox" name="extra" value="5" /> Gift Packaging
+            $5</label
+          >
+        </fieldset>
+        <!-- The <button> tag defines a clickable button.
+Inside a <button> element you can put text (and tags like <i>, <b>, <strong>, <br>, <img>, etc.). That is not possible with a button created with the <input> element! -->
+        <button type="submit">Place Order</button>
+        <button type="reset">Reset</button>
+      </form>
+      <!-- The <div> tag defines a division or a section in an HTML document.
+The <div> tag is used as a container for HTML elements - which is then styled with CSS or manipulated with JavaScript.
+The <div> tag is easily styled by using the class or id attribute.
+Any sort of content can be put inside the <div> tag!  -->
+      <div id="summary" hidden></div>
+    </main>
+    <footer>
+      <p>TrenDtees</p>
+      <p>
+        <a href="#">Home</a> | <a href="#">Shop</a> | <a href="#">About</a> |
+        <a href="#">Contact</a>
+      </p>
+      <p>456 West Main Street, Trend City, TX 77777</p>
+      <p>Phone:777-TREND(87363) | service@trenDtees.biz</p>
+
+      <p>&copy; 2026 TrenDtees</p>
+    </footer>
+  </body>
+</html>
